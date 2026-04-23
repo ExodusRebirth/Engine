@@ -1,0 +1,15 @@
+
+##Engine
+build/
+bin/
+obj/
+out/
+CMakeFiles/
+CMakeCache.txt
+cmake_install.cmake
+Makefil
+
+##Game
+assets/
+DawnWatch/
+Dawnwatch
